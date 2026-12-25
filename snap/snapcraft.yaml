@@ -10,19 +10,18 @@ description: |
   formats numbers, and offers titles, row numbers, zebra stripes, sorting,
   filtering and a quick --peek summary.
 
-  **Examples**
+  **Getting started**
+
+  Print a file, a database table or standard input:
 
      tennis data.csv
      tennis data.csv --title "Sales" --zebra --row-numbers
      tennis app.db --table users
      cat data.json | tennis
 
-  **File access**
+  **Access**
 
-  tennis can read files in your home directory and from standard input. To
-  also read files on USB drives and other removable media (/media, /mnt), run:
-
-     sudo snap connect tennis:removable-media
+  tennis can read files in your home directory.
 license: MIT
 grade: stable
 confinement: strict
